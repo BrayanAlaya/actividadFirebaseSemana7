@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "845744859432",
+    "project_id": "actividadfirebasesemana7",
+    "storage_bucket": "actividadfirebasesemana7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:845744859432:android:6f99c60e4fc442b04d881d",
+        "android_client_info": {
+          "package_name": "com.teach.actividadfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaIevZtovZeel00mBgO1vunqS89-JfQAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
